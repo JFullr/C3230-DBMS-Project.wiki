@@ -3,22 +3,16 @@ Highest Priority
 
 * Inserting, editing, deleting nurse data into the database with SQL/interface
      * Construct queries from forms
-     * Construct queries from text field/ text area
 * Inserting, editing, deleting checkup data into the database with SQL/interface
      * Construct queries from forms
-     * Construct queries from text field/ text area
 * Inserting, editing, deleting doctor data into the database with SQL/interface
      * Construct queries from forms
-     * Construct queries from text field/ text area
 * Inserting, editing, deleting patient data into the database with SQL/interface
      * Construct queries from forms
-     * Construct queries from text field/ text area
 * Inserting, editing, deleting appointment data into the database with SQL/interface
      * Construct queries from forms
-     * Construct queries from text field/ text area
 * Inserting, editing, deleting diagnosis data into the database with SQL/interface
      * Construct queries from forms
-     * Construct queries from text field/ text area
 
 High Priority
 =
@@ -32,15 +26,14 @@ High Priority
      * Allow raw queries
 * Inserting, editing, deleting available medical test data into the database with SQL/interface
      * Construct queries from forms
-     * Construct queries from text field/ text area
 
 Moderate Priority
 =
-* Create log in system for nurses
+* Create log in system for nurse distinction
      * Construct SQL log in query from forms
-* Create log in system for doctors
+* Create log in system for doctors distinction
      * Construct SQL log in query from forms
-* Create log in system for administrators
+* Create log in system for administrators distinction
      * Construct SQL log in query from forms
 
 Low Priority
