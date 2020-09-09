@@ -19,6 +19,8 @@ Highest Priority
 High Priority
 =
 
+* Create log in system for administrators distinction
+     * Construct SQL log in query from forms
 * Database search for patients by their information for nurses, doctors, and administrators 
      * Construct queries from forms
 * Data accessible for queries from nurses are constrained to their specified patients
@@ -37,8 +39,6 @@ Moderate Priority
 * Create log in system for nurse distinction
      * Construct SQL log in query from forms
 * Create log in system for doctors distinction
-     * Construct SQL log in query from forms
-* Create log in system for administrators distinction
      * Construct SQL log in query from forms
 * Return modified fields for administrators with queries
      * Construct queries from forms
