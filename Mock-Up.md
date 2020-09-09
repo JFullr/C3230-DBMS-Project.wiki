@@ -1,2 +1,2 @@
 TBD
-Mock up of the eventual user interface
+Mock up of the user interface
