@@ -13,6 +13,8 @@ Highest Priority
      * Construct queries from forms
 * Inserting, editing, deleting diagnosis data into the database with SQL/interface
      * Construct queries from forms
+* Inserting, editing, deleting lab test data into the database with SQL/interface
+     * Construct queries from forms
 
 High Priority
 =
@@ -27,6 +29,8 @@ High Priority
      * Allow raw queries
 * Inserting, editing, deleting available medical test data into the database with SQL/interface
      * Construct queries from forms
+* Inserting, editing, deleting lab test orders for patients by nurses and doctors 
+     * Construct queries from forms
 
 Moderate Priority
 =
@@ -36,6 +40,10 @@ Moderate Priority
      * Construct SQL log in query from forms
 * Create log in system for administrators distinction
      * Construct SQL log in query from forms
+* Return modified fields for administrators with queries
+     * Construct queries from forms
+     * Construct queries from text field/ text area
+     * Allow raw queries
 
 Low Priority
 =
