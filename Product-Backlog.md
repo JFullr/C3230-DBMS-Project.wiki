@@ -11,7 +11,7 @@ Highest Priority
      * Construct queries from forms
 * Inserting, editing, deleting appointment data into the database with SQL/interface
      * Construct queries from forms
-* Inserting, editing, deleting diagnosis data into the database with SQL/interface
+* Inserting and editing final diagnosis data into the database with SQL/interface
      * Construct queries from forms
 * Inserting, editing, deleting lab test data into the database with SQL/interface
      * Construct queries from forms
@@ -44,6 +44,10 @@ Moderate Priority
      * Construct queries from forms
      * Construct queries from text field/ text area
      * Allow raw queries
+* Constrain appointments viewable and editable by nurses to be only those that have not already occurred
+     * Construct SQL log in query from forms
+* Constrain appointments being editable once the final diagnosis has been put in
+     * Construct SQL log in query from forms
 
 Low Priority
 =
