@@ -11,7 +11,7 @@ Highest Priority
      * Construct queries from forms
 * Inserting, editing, deleting appointment data into the database with SQL/interface
      * Construct queries from forms
-* Inserting and editing final diagnosis data into the database with SQL/interface
+* Inserting, editing, deleting diagnosis data into the database with SQL/interface
      * Construct queries from forms
 * Inserting, editing, deleting lab test data into the database with SQL/interface
      * Construct queries from forms
