@@ -1,6 +1,6 @@
 Highest Priority
 =
-
+* Disallow overlapping appointments and conflicting information
 * Inserting, editing, deleting nurse data into the database with SQL/interface
      * Construct queries from forms
 * Inserting, editing, deleting checkup data into the database with SQL/interface
@@ -17,9 +17,10 @@ Highest Priority
 High Priority
 =
 
+* Database search for patients by their information for nurses, doctors, and administrators 
+     * Construct queries from forms
 * Data accessible for queries from nurses are constrained to their specified patients
      * Construct queries from forms
-     * Construct queries from text field/ text area
 * Inserting, editing, deleting arbitrarily for administrators with SQL/interface
      * Construct queries from forms
      * Construct queries from text field/ text area
